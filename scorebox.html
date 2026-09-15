@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Practice</title>
+    <link rel="stylesheet" href="/scorebox/scorebox.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caacupe+One&display=swap" rel="stylesheet">
+
+  </head>
+  <body>
+    <div id="score-box">
+      <div id="home-box">
+        <p class="title">Home</p>
+        <div id="home-score" class="score">2</div>
+        <div id="button">
+          <button id="score-home-button1" class="score-button" onclick="homeAdd1()" >+1</button>
+          <button id="score-home-button2" 
+          class="score-button" onclick="homeAdd2()">+2</button>
+          <button id="score-home-button3" 
+          class="score-button" onclick="homeAdd3()">+3</button>
+        </div>
+
+      </div>
+      <div id="reset"><button id="reset-button"onclick="reset()">Reset</button></div>
+      <div id="home-box">
+        <p class="title">Guest</p>
+        <div id="guess-score"class="score"></div>
+        <div id="button">
+          <button id="score-guest-button1" class="score-button" onclick="addGuest1()">+1</button>
+          <button id="score-guest-button2"class="score-button"  onclick="addGuest2()">+2</button>
+          <button id="score-guest-button3"class="score-button" 
+          onclick="addGuest3()">+3</button>
+        </div>
+      </div>
+    </div>
+   
+
+    <script src="/scorebox/scorebox.js">
+      
+    </script>
+   
+  </body>
+</html>
